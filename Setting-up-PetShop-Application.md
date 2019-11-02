@@ -45,4 +45,4 @@ Make sure the following prerequisites are satisfied in your computer before star
 ## Deploy NG Web APP to Azure
 
 * Open the PetshopUI folder in visual code, if not opened already.
-* Navigate to environment.prod.ts and then copy the api url,you have pasted in the notepad
+* Navigate to environment.prod.ts and then copy the api url,you have pasted in the notepad'
