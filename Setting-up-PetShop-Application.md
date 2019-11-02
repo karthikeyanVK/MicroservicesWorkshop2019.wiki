@@ -5,7 +5,8 @@ https://github.com/karthikeyanVK/MicroservicesWorkshop2019.git
 
 Make sure the following prerequisites are satisfied in your computer before starting this exercise.
 
-* Visual Studio Code installed with Azure functions templates
+* Visual Studio Code installed with Azure functions templates.
+* Install Azure App Service, Docker extensions.
 * Free/MSDN azure subscription for the  hands-on exercise.
 * Latest Version of Git Installed.
 
@@ -22,6 +23,26 @@ Make sure the following prerequisites are satisfied in your computer before star
 * Now open the folder api folder eg:- D:\Karthik\Meetup\Handson\Monotomicro\Petshop\PetShop.API
 * Press F5 to run the solution(Include neccessary plugin if needed). 
 
+## Deploy Web API to Azure
+* Create a database named Petshop and create a connection string as below. 
+ "Server=tcp:entitytestsample.database.windows.net,1433;Initial Catalog=petshop2019;Persist Security Info=False;User ID=entitytestsample;Password=P3tshop123!;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=0;"
+* Make Sure Azure extension is installed in Visual Studio Code.
+* Sign into azure using visual studio code.
+![](\Images\setup\signazure.png)
+* Open the visual studio code which is pointing to D:\Karthik\Meetup\Handson\Monotomicro\Petshop\PetShop.API
+* Create deployment package by running the command `dotnet publish -c Release -o ./publish`
+* Press CTRL+P in the web API.
+* Type ">deploy to web app"
+![](\Images\setup\deploywebapp.png)
+* Select the subscription, create the web app and then deploy.
+* You have successfully created an API app for our Petshop
+* Login to portal
+* Find the app you have created.
+* Copy the URL and save it in the notepad
+* Update your connection string with key as �DefaultConnection� and value as connection string from the database created.
+![](\Images\setup\connsetting.png)
 
+## Deploy NG Web APP to Azure
 
-
+* Open the PetshopUI folder in visual code, if not opened already.
+* Navigate to environment.prod.ts and then copy the api url,you have pasted in the notepad
