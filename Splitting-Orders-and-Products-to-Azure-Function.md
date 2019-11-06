@@ -33,7 +33,7 @@ docker run -t -p 8080:80 petshoporders
 
 * Add New Project in Petshop.API Solution and search for function in the “New Project” Popup. Name it as PetShop.Products. ![image](https://a92ouw.bn.files.1drv.com/y4mDFni6p-KUjwtBmzXJWRR1E1Kz4WN8rz5xc3_UUUvUcydVDX3ZxERvXs3VSnpWKQRp4-N2iH3j6IjGAM3SrEWShhBVsH1rAQRlgvJxTYDSbpk4G_kIlL9xnQ8banAaoNzBzM9mragOtnulne4_Ctt564jFG3QdT-Y3mzsOs5OtT8jYCn9eVajBiLMoFEM6A9M_6rxUcodLOMWG5Ql3aCaBQ?width=942&height=657&cropmode=none)
 * Make sure you select AzureFunction V2.Net core.
-*  ![image](https://bt2ouw.bn.files.1drv.com/y4muFdJz0yGlQJxZX8JeIjhPGkc8f-hMmGeAeny_WXh2e04l355fI9i28YvXJV_4PoHVVCd2KCYTv8jJ1ay2eSot4kYVIXq0b4lZ9Ae5m2PZ_kMUpkT9zDh8AVPTJRje9NpFzPHucYWXBLIsHMcr0ex7DV6tQIRlLn_SorJMT4BnGd79y7-sYj_6unVBF8xrtEekDFuyv_GOYdmai5mHH7HqQ?width=728&height=422&cropmode=none)
+* ![image](https://bt2ouw.bn.files.1drv.com/y4muFdJz0yGlQJxZX8JeIjhPGkc8f-hMmGeAeny_WXh2e04l355fI9i28YvXJV_4PoHVVCd2KCYTv8jJ1ay2eSot4kYVIXq0b4lZ9Ae5m2PZ_kMUpkT9zDh8AVPTJRje9NpFzPHucYWXBLIsHMcr0ex7DV6tQIRlLn_SorJMT4BnGd79y7-sYj_6unVBF8xrtEekDFuyv_GOYdmai5mHH7HqQ?width=728&height=422&cropmode=none)
 * Rename the Function1.cs to SaveProduct.cs.
 * Copy the code in to Azure function created from the [Gist](https://gist.github.com/karthikeyanVK/ace2183652d2d31ad0925548ec0cf37f)
 * Add One more azure function by clicking on the project and name it as GetProduct.cs and select the type as HTTPTrigger. Make sure you select AzureFunction V2.Net core. ![image](https://bt2ouw.bn.files.1drv.com/y4muFdJz0yGlQJxZX8JeIjhPGkc8f-hMmGeAeny_WXh2e04l355fI9i28YvXJV_4PoHVVCd2KCYTv8jJ1ay2eSot4kYVIXq0b4lZ9Ae5m2PZ_kMUpkT9zDh8AVPTJRje9NpFzPHucYWXBLIsHMcr0ex7DV6tQIRlLn_SorJMT4BnGd79y7-sYj_6unVBF8xrtEekDFuyv_GOYdmai5mHH7HqQ?width=728&height=422&cropmode=none)
@@ -54,3 +54,5 @@ docker build -t petshopproducts -f  "PetShop.Products/DockerFile" .
 ```
 docker run -t -p 8085:80 petshopproducts
 ```
+
+* Now test the same using Postman with the url -[ http://localhost:8085/api/SaveProduct]( http://localhost:8085/api/SaveProduct) <span class="colour" style="color: rgb(80, 80, 80);">& </span>[http://localhost:8085/api/GetProducts]( http://localhost:8085/api/SaveProduct)<span class="colour" style="color: rgb(80, 80, 80);">  and use the same body which is used before. </span>
