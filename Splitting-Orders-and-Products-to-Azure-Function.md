@@ -48,3 +48,9 @@ docker run -t -p 8080:80 petshoporders
 ```
 docker build -t petshopproducts -f  "PetShop.Products/DockerFile" .
 ```
+<br>
+* Now run the azure function to test whether our orders app runs fine in docker environment.
+
+```
+docker run -t -p 8085:80 petshopproducts
+```
