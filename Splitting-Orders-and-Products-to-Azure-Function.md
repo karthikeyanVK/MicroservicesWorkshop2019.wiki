@@ -1,1 +1,1 @@
-sdADsa
+# Principle: Deploy Independently & Consumer First
