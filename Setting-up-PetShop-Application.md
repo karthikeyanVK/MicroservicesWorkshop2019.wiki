@@ -30,7 +30,7 @@ Make sure the following prerequisites are satisfied in your computer before star
 * Sign into azure using visual studio code.
 ![](\Images\setup\signazure.png)
 * Open the visual studio code which is pointing to D:\Karthik\Meetup\Handson\Monotomicro\Petshop\PetShop.API
-* Create deployment package by running the command `dotnet publish -c Release -o ./publish`
+
 * Press CTRL+P in the web API.
 * Type ">deploy to web app"
 ![](\Images\setup\deploywebapp.png)
@@ -41,8 +41,19 @@ Make sure the following prerequisites are satisfied in your computer before star
 * Copy the URL and save it in the notepad
 * Update your connection string with key as �DefaultConnection� and value as connection string from the database created.
 ![](\Images\setup\connsetting.png)
+* Create deployment package by running the command on (D:\Karthik\Meetup\Handson\Monotomicro\Petshop)
+    `dotnet publish -c Release -o ./publish`
+* Right click on the publish folder and deploy to the app created.
+![](\Images\setup\publish.png)
 
 ## Deploy NG Web APP to Azure
 
 * Open the PetshopUI folder in visual code, if not opened already.
-* Navigate to environment.prod.ts and then copy the api url,you have pasted in the notepad'
+* Navigate to environment.ts(use CTRL+P) and then copy the api url, you have pasted in the notepad in both orderServiceUrl and productServiceUrl.
+* Run “ng build --prod”
+* Right click on the dist folder and click Deploy to Web App.
+* Select the subscription, create the web app and then deploy.
+* You have successfully created an Web app for our Petshop
+* Login to portal
+* Find the app you have created.
+* Copy the URL and save it in the notepad
