@@ -1,0 +1,18 @@
+{
+  "name": "",
+  "isOrdered": true,
+  "folders": {
+    "Images": {
+      "name": "Images",
+      "isOrdered": true,
+      "folders": {},
+      "files": {}
+    }
+  },
+  "files": {
+    "Home": 0,
+    "Setting-up-PetShop-Application": 1,
+    "Splitting-Orders-and-Products-to-Azure-Function": 2,
+    "vgf": 3
+  }
+}
