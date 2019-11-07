@@ -1,4 +1,4 @@
-or this hands-on we will be using the pet shop sample code that is available in GitHub.
+This hands-on we will be using the pet shop sample code that is available in GitHub.
 
 https://github.com/karthikeyanVK/MicroservicesWorkshop2019.git
 
