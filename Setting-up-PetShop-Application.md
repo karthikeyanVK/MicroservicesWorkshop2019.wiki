@@ -18,7 +18,7 @@ Make sure the following prerequisites are satisfied in your computer before star
 * Open the PetshopUI folder in Visual Studio Code.
 * Run ng serve in the command prompt and you make sure you see the below screen by navigating to the URL http://localhost:4200/
 
-![](%5CImages%5Csetup%5Cngpage.png)
+![](https://b91dya.bn.files.1drv.com/y4mIkZ-V4yCyPmxdkj6FkMtzxtUFraiXq-BzYitlrJhf1r3EFZdETtvTU7Dm-492IVOJNnvEoQSLlP5ruwv-aSdclerG-6v8ePOZV_c1jflgdCNtyoKsgCATRU4IDiz1kVfO2l2E2A-phvXMEJq-7X-Rz0X3_ZWnk3lRsyObPfslE2yWTdKmL8mhwpWZHFiPLrSg48_pvB3eSnXacBEtkpVFA?width=660&height=527&cropmode=none)
 
 * Now open the folder api folder eg:- D:\Karthik\Meetup\Handson\Monotomicro\Petshop\PetShop.API
 * Press F5 to run the solution(Include neccessary plugin if needed).
