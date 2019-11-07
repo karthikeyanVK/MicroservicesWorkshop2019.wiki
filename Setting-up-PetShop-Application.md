@@ -29,7 +29,7 @@ Make sure the following prerequisites are satisfied in your computer before star
 "Server=tcp:entitytestsample.database.windows.net,1433;Initial Catalog=petshop2019;Persist Security Info=False;User ID=entitytestsample;Password=P3tshop123!;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=0;"
 * Open the PetShop.API Solution if not opened already. Right click on the “PetShop.API” and click Publish.
 * Sign into azure using visual studio code.
-![](%5CImages%5Csetup%5Csignazure.png)
+ ![](https://y91dya.bn.files.1drv.com/y4mjLQ2xLrXtp4g41iVaMEiEP0hz__ai1_19MnbKjvhq6qMAcmJ09pH_RSn0g41p131D8KJw-eE1rlCxKPvDTp6Vj1cwg0E0p6WCUP05dypAydbdBobcWY-JLFKxD8H9upIrxbxVdJUu7PQMdLmt498RpxPYUxpkFzReR_PS0Lc4j7WclMNdrNZ9qfBvM40BrJBBeLL05bwWjXm8cR-vz1l8Q?width=408&height=489&cropmode=none)
 * Open the visual studio code which is pointing to D:\Karthik\Meetup\Handson\Monotomicro\Petshop\PetShop.API
 * Select Create New in the Popup.
 * Give a unique name for the app and click create.
