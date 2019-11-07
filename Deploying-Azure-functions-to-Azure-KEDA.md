@@ -15,7 +15,6 @@
 * Click and leave all the defaults and then click create, to create the kubernetes.
 * It will take a while to spin up. Mean while open up powershell and navigate to orders project.eg:- E:\Handson\MicroservicesWorkshop2019\PetShop.API\PetShop.Order
 
-<br>
 # Playing with Kubernetes using KubeCtl
 
 **Kubectl** is a command line interface for running commands against Kubernetes clusters.
