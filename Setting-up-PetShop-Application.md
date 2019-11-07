@@ -27,24 +27,14 @@ Make sure the following prerequisites are satisfied in your computer before star
 
 * Create a database named Petshop and create a connection string as below.
 "Server=tcp:entitytestsample.database.windows.net,1433;Initial Catalog=petshop2019;Persist Security Info=False;User ID=entitytestsample;Password=P3tshop123!;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=0;"
-* Make Sure Azure extension is installed in Visual Studio Code.
+* Open the PetShop.API Solution if not opened already. Right click on the “PetShop.API” and click Publish.
 * Sign into azure using visual studio code.
 ![](%5CImages%5Csetup%5Csignazure.png)
 * Open the visual studio code which is pointing to D:\Karthik\Meetup\Handson\Monotomicro\Petshop\PetShop.API
-* Press CTRL+P in the web API.
-* Type ">deploy to web app"
-![](%5CImages%5Csetup%5Cdeploywebapp.png)
-* Select the subscription, create the web app and then deploy.
+* Select Create New in the Popup.
+* Give a unique name for the app and click create.
 * You have successfully created an API app for our Petshop
-* Login to portal
-* Find the app you have created.
-* Copy the URL and save it in the notepad
-* Update your connection string with key as �DefaultConnection� and value as connection string from the database created.
-![](%5CImages%5Csetup%5Cconnsetting.png)
-* Create deployment package by running the command on (D:\Karthik\Meetup\Handson\Monotomicro\Petshop)
-`dotnet publish -c Release -o ./publish`
-* Right click on the publish folder and deploy to the app created.
-![](%5CImages%5Csetup%5Cpublish.png)
+*Copy the url from the opened website and save it in a notepad. 
 
 ## Deploy NG Web APP to Azure
 
