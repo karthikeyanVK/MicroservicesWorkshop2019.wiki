@@ -49,14 +49,37 @@ az aks get-credentials --resource-group <resource grp name> --name <AKS Name>
 
 * Make sure you see the success message as below.
  ![image](https://cn0n3w.bn.files.1drv.com/y4m1I87ccEj4XlYaNhhI3jYe-05yc8Alcxl6vpB0pJe1kzbP298cUEIH2Otk-rqa_yKf7FoPck2ajlUdfG247S3ZS7bDFAmbAfWyyUhEmgP5lG8xaFNUjer98IVmUWjSvCzXsOPQVC8lFUuoW08tm_7WSTY1FzoK2a5CD84sMAXOE6XPk01cJ575lF_A_xdeEuolCl0LRi-2ikWck96Yyy5UA?width=847&height=53&cropmode=none)
-* Login to
 * Run the below command to create yaml file, which has configuration for the Orders azure function to be deployed to KEDA.
 
 ```
  func kubernetes deploy --name petshoporders --registry <your-docker-registry-name> --javascript --dry-run > deploy.yaml
 ```
 
-*
+* Deploy the petshoporders to KEDA resources.
 
+```
+kubectl apply -f deploy.yaml
+```
+
+* Navigate to PetShop.Products project in powershell .eg:- E:\Handson\MicroservicesWorkshop2019\PetShop.API\PetShop.Products.
+* Run the below command to create yaml file, which has configuration for the Products azure function to be deployed to KEDA.
+
+```
+ func kubernetes deploy --name petshoproducts --registry <your-docker-registry-name> --javascript --dry-run > deploy.yaml
+```
+
+* Deploy the petshopproducts to KEDA resources.
+
+```
+kubectl apply -f deploy.yaml
+```
 <br>
-<br>
+* In the powershell, enter command below to know the Ip of the deployed order and product services
+
+```
+kubectl get services -w
+```
+
+* ![image](https://b90n3w.bn.files.1drv.com/y4mdE0KGdB70P8eXNT6_09P7_249snMtJQRDQeOOrVEChmRzvdXN8NHkKYo1HfO2RWzlfqIIiK5TNkuXcfIPwIDcBmtWWQJ0xUg_wxHTtNouP2EgtyGIYihawDFexjYWl4YR06UOScAg5AM1tFZku0O8YYVoc08Jq6rzTiQYr5so4k5TJKTi2aY2XoTW0oTmc3r_eRSjycA-fiJe1AuAnfqSA?width=660&height=73&cropmode=none)
+* Open the visual studio code which has petshopui.
+* Navigate to
