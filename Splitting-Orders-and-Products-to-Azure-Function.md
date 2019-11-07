@@ -55,4 +55,18 @@ docker build -t petshopproducts -f  "PetShop.Products/DockerFile" .
 docker run -t -p 8085:80 petshopproducts
 ```
 
-* Now test the same using Postman with the url -[ http://localhost:8085/api/SaveProduct](http://localhost:8085/api/SaveProduct) <span class="colour" style="color:rgb(80, 80, 80)">& </span>[http://localhost:8085/api/GetProducts](http://localhost:8085/api/SaveProduct)  and use the same body which is used before. 
+* Now test the same using Postman with the url -[ http://localhost:8085/api/SaveProduct](http://localhost:8085/api/SaveProduct) <span class="colour" style="color:rgb(80, 80, 80)">& </span>[http://localhost:8085/api/GetProducts](http://localhost:8085/api/SaveProduct) and use the same body which is used before.
+* Check docker login authenticates successfully.
+* Open powershell and run the below command to prepare the orders and product images.
+
+```
+docker tag petshoporders <your-docker-registry-name>/petshoporders 
+docker tag petshoporders <your-docker-registry-name>/petshoporders
+```
+
+* Push the file to docker hub using the below command.
+
+```
+docker push karthik3030/petshoporders 
+docker push karthik3030/petshopproducts
+```

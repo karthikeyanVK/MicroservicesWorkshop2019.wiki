@@ -1,4 +1,4 @@
-For this hands-on we will be using the pet shop sample code that is available in GitHub.
+or this hands-on we will be using the pet shop sample code that is available in GitHub.
 
 https://github.com/karthikeyanVK/MicroservicesWorkshop2019.git
 
@@ -28,13 +28,10 @@ Make sure the following prerequisites are satisfied in your computer before star
 * Create a database named Petshop and create a connection string as below.
 "Server=tcp:entitytestsample.database.windows.net,1433;Initial Catalog=petshop2019;Persist Security Info=False;User ID=entitytestsample;Password=P3tshop123!;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=0;"
 * Open the PetShop.API Solution if not opened already. Right click on the “PetShop.API” and click Publish.
-* Sign into azure using visual studio code.
- ![](https://y91dya.bn.files.1drv.com/y4mjLQ2xLrXtp4g41iVaMEiEP0hz__ai1_19MnbKjvhq6qMAcmJ09pH_RSn0g41p131D8KJw-eE1rlCxKPvDTp6Vj1cwg0E0p6WCUP05dypAydbdBobcWY-JLFKxD8H9upIrxbxVdJUu7PQMdLmt498RpxPYUxpkFzReR_PS0Lc4j7WclMNdrNZ9qfBvM40BrJBBeLL05bwWjXm8cR-vz1l8Q?width=408&height=489&cropmode=none)
-* Open the visual studio code which is pointing to D:\Karthik\Meetup\Handson\Monotomicro\Petshop\PetShop.API
 * Select Create New in the Popup.
 * Give a unique name for the app and click create.
 * You have successfully created an API app for our Petshop
-* Copy the url from the opened website and save it in a notepad. 
+* Copy the url from the opened website and save it in a notepad.
 
 ## Deploy NG Web APP to Azure
 
