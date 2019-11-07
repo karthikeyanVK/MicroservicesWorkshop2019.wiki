@@ -34,7 +34,7 @@ Make sure the following prerequisites are satisfied in your computer before star
 * Select Create New in the Popup.
 * Give a unique name for the app and click create.
 * You have successfully created an API app for our Petshop
-*Copy the url from the opened website and save it in a notepad. 
+* Copy the url from the opened website and save it in a notepad. 
 
 ## Deploy NG Web APP to Azure
 
