@@ -82,4 +82,5 @@ kubectl get services -w
 
 * ![image](https://b90n3w.bn.files.1drv.com/y4mdE0KGdB70P8eXNT6_09P7_249snMtJQRDQeOOrVEChmRzvdXN8NHkKYo1HfO2RWzlfqIIiK5TNkuXcfIPwIDcBmtWWQJ0xUg_wxHTtNouP2EgtyGIYihawDFexjYWl4YR06UOScAg5AM1tFZku0O8YYVoc08Jq6rzTiQYr5so4k5TJKTi2aY2XoTW0oTmc3r_eRSjycA-fiJe1AuAnfqSA?width=660&height=73&cropmode=none)
 * Open the visual studio code which has petshopui.
-* Navigate to
+* Navigate to environment.ts eg:-  E:\Handson\Test\MicroservicesWorkshop2019\PetShopUI\src\environments\environment.ts and change url accordingly as below. ![image](https://ct0n3w.bn.files.1drv.com/y4mmhBD_9wE5jjbdnUs8sppXczXVvMEKFxJUf3cvfs-0CVopFHVF6eMvQH7ABK-tOrX5TyE78ripqQ7nCoPHLyUUfwKTOQFBGErFgXFE0z0ljidtt-mF0iI6oJ1Re9u3EvhyWwNArmz7XcVUeP53Cu6jTQcsYOg7YjlO0XOAdiDyFMJHRm3ceUeS22m9313ZdzX6D4-YmfLJ3twLNFQ8r2Mlg?width=660&height=244&cropmode=none)
+* Test locally by adding a product and ordering a product.

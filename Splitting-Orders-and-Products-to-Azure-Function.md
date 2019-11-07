@@ -61,7 +61,7 @@ docker run -t -p 8085:80 petshopproducts
 
 ```
 docker tag petshoporders <your-docker-registry-name>/petshoporders 
-docker tag petshoporders <your-docker-registry-name>/petshoporders
+docker tag petshopproducts <your-docker-registry-name>/petshopproducts
 ```
 
 * Push the file to docker hub using the below command.
