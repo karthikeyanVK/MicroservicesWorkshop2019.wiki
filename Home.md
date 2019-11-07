@@ -1,6 +1,6 @@
 Welcome to the Microservices Workshop 2019 
 
-1. Get your pre-requisites ready: https://github.com/karthikeyanVK/MicroservicesWorkshop2019/wiki/Pre-requisite-For-WorkShop
+1. [Get your Prerequisites ready](https://github.com/karthikeyanVK/MicroservicesWorkshop2019/wiki/Pre-requisite-For-WorkShop) 
 2. [Setup PetShop Application](https://github.com/karthikeyanVK/MicroservicesWorkshop2019/wiki/Setting-up-PetShop-Application)
 3. [Splitting Orders and Products to Azure Function](https://github.com/karthikeyanVK/MicroservicesWorkshop2019/wiki/Splitting-Orders-and-Products-to-Azure-Function)
 4. 
