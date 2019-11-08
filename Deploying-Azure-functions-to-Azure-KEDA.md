@@ -49,6 +49,12 @@ az aks get-credentials --resource-group <resource grp name> --name <AKS Name>
 
 * Make sure you see the success message as below.
  ![image](https://cn0n3w.bn.files.1drv.com/y4m1I87ccEj4XlYaNhhI3jYe-05yc8Alcxl6vpB0pJe1kzbP298cUEIH2Otk-rqa_yKf7FoPck2ajlUdfG247S3ZS7bDFAmbAfWyyUhEmgP5lG8xaFNUjer98IVmUWjSvCzXsOPQVC8lFUuoW08tm_7WSTY1FzoK2a5CD84sMAXOE6XPk01cJ575lF_A_xdeEuolCl0LRi-2ikWck96Yyy5UA?width=847&height=53&cropmode=none)
+* Install KEDA using the below command.
+
+```
+func kubernetes install --namespace keda
+```
+
 * Run the below command to create yaml file, which has configuration for the Orders azure function to be deployed to KEDA. Make sure you replace \<your-docker-registry-name> with your docker account name
 
 ```
@@ -68,7 +74,7 @@ kubectl apply -f deploy.yaml
  func kubernetes deploy --name petshoproducts --registry <your-docker-registry-name> --dry-run > deploy.yaml
 ```
 
-* Deploy the petshopproducts to KEDA resources.
+* Run the below command to Deploy the petshopproducts to KEDA resources.
 
 ```
 kubectl apply -f deploy.yaml
@@ -84,5 +90,6 @@ kubectl get services -w
 * Open the visual studio code which has petshopui.
 * Navigate to environment.ts eg:-  E:\Handson\Test\MicroservicesWorkshop2019\PetShopUI\src\environments\environment.ts and change url accordingly as below. ![image](https://ct0n3w.bn.files.1drv.com/y4mmhBD_9wE5jjbdnUs8sppXczXVvMEKFxJUf3cvfs-0CVopFHVF6eMvQH7ABK-tOrX5TyE78ripqQ7nCoPHLyUUfwKTOQFBGErFgXFE0z0ljidtt-mF0iI6oJ1Re9u3EvhyWwNArmz7XcVUeP53Cu6jTQcsYOg7YjlO0XOAdiDyFMJHRm3ceUeS22m9313ZdzX6D4-YmfLJ3twLNFQ8r2Mlg?width=660&height=244&cropmode=none)
 * Test locally by adding a product and ordering a product.
+* Next:
 
 kubectl create clusterrolebinding kubernetes-dashboard --clusterrole=cluster-admin --serviceaccount=kube-system:kubernetes-dashboard
