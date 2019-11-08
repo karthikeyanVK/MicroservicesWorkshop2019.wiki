@@ -11,7 +11,7 @@ Make sure the following prerequisites are satisfied in your computer before star
 
 **Steps to be followed.**
 
-* Create a folder eg:-D:\Handson. Open the folder in Command Prompt and type "git clone https://github.com/karthikeyanVK/MicroservicesWorkshop2019.git"
+* Create a folder eg:-D:\Handson. Open the folder in Command Prompt and type `git clone https://github.com/karthikeyanVK/MicroservicesWorkshop2019.git`
 * Navigate to the clone folder(D:\Handson\MicroservicesWorkshop2019\PetShopUI)
 * Run npm install -g @angular/cli and then
 * Run npm install
