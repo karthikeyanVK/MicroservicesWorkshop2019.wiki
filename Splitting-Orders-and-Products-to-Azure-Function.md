@@ -62,7 +62,13 @@ docker run -t -p 8085:80 petshopproducts
 ```
 
 * Now test the same using Postman with the url -[ http://localhost:8085/api/SaveProduct](http://localhost:8085/api/SaveProduct) <span class="colour" style="color:rgb(80, 80, 80)">& </span>[http://localhost:8085/api/GetProducts](http://localhost:8085/api/SaveProduct) and use the same body which is used before.
-* Check docker login authenticates successfully.
+* Open Powershell
+* Check docker login authenticates successfully by running the command
+
+```
+`docker login`
+```
+
 * Open powershell and run the below command to prepare the orders and product images.
 
 ```
@@ -76,3 +82,7 @@ docker tag petshopproducts <your-docker-registry-name>/petshopproducts
 docker push karthik3030/petshoporders 
 docker push karthik3030/petshopproducts
 ```
+<br>
+Next: [Deploying Azure functions to Azure KEDA](https://github.com/karthikeyanVK/MicroservicesWorkshop2019/wiki/Deploying-Azure-functions-to-Azure-KEDA)
+
+# Deploying Azure functions to Azure KEDA

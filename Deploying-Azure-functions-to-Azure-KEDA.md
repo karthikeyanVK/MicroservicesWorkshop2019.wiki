@@ -19,7 +19,7 @@
 
 **Kubectl** is a command line interface for running commands against Kubernetes clusters.
 <br>
-* On the Powershell window type
+* On the Powershell window. Execute the below command
 
 ```
  az login
