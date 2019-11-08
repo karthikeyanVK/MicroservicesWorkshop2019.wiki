@@ -13,6 +13,7 @@
     "Home": 0,
     "Setting-up-PetShop-Application": 1,
     "Splitting-Orders-and-Products-to-Azure-Function": 2,
-    "Deploying-Azure-functions-to-Azure-KEDA": 3
+    "Deploying-Azure-functions-to-Azure-KEDA": 3,
+    "Pre-requisite-For-WorkShop": 4
   }
 }

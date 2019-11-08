@@ -19,7 +19,7 @@
 docker build -t petshoporders -f  "PetShop.Orders/DockerFile" .
 ```
 
-* Now run the azure function to test whether our orders app runs fine in docker environment.
+* Now run the azure function using below command to check whether our orders app runs fine in docker environment.
 
 ```
 docker run -t -p 8080:80 petshoporders
@@ -43,8 +43,8 @@ docker run -t -p 8080:80 petshoporders
 * Copy the code in to Azure function GetProducts.cs from the [Gist](https://gist.github.com/karthikeyanVK/6ebe827b73b7b4a444e70a65dc1433e2)
 * Right click on Petshop.Orders and Add New Azure Function and name it as SaveProduct.cs. Select HTTPTrigger as type on next popup.
 * Run PetShop.Product project
-* Test GetProducts function using postman. Choose get method in postman. ![image](https://b92ouw.bn.files.1drv.com/y4mgWj58egAkRh5lI7J5_bIbVYmE6yXrCcoPXI-_4cuz4tyIUXFId_ddVuU5bMKr8b1KOfZM8PXlsmLamayG0QmCArH8OkHgLC2f3u-bsJMNoA3I9ZWtaz8E6aM2RYfTwWHEb1IGQxDvfEi7qMGsdZI2iBhyT3uIGOEwnzyOX6EBsaid-3BPfLfIVYfAw5kj6svwpZUcyCp7_JGvtFzOdbp0Q?width=1507&height=737&cropmode=none)
-* Test SaveProduct function using postman. Choose POST method in postman. Use the body details from the [Gist](https://gist.github.com/karthikeyanVK/5833fbf6e6f1a334c5ab2a2a579aabce) ![image](https://ct2ouw.bn.files.1drv.com/y4mpKlLL0dAc2mUYhIgJF7e-_tuc70yr6rcmmJf7T13ZjsB2tDM5jW-IttvYC0XdqQPF5pythX-v_sH2kxcwwFxOKbU29fs4bO-j9rjVymKe9arLH9SAAZfffYhFeGQ4quCaRwHDLmBcEicgImkDrKEmn0BhMjvLAOxCPNV8McN74tbVJlAZrvqrRvBDF7qZ_paGVNd1CBONSdHum2DhrE-FQ?width=1111&height=664&cropmode=none)
+* Test GetProducts function using postman. Choose get method in postman. URL: http://localhost:8085/api/GetProducts![image](https://b92ouw.bn.files.1drv.com/y4mgWj58egAkRh5lI7J5_bIbVYmE6yXrCcoPXI-_4cuz4tyIUXFId_ddVuU5bMKr8b1KOfZM8PXlsmLamayG0QmCArH8OkHgLC2f3u-bsJMNoA3I9ZWtaz8E6aM2RYfTwWHEb1IGQxDvfEi7qMGsdZI2iBhyT3uIGOEwnzyOX6EBsaid-3BPfLfIVYfAw5kj6svwpZUcyCp7_JGvtFzOdbp0Q?width=1507&height=737&cropmode=none)
+* Test SaveProduct function using postman. Choose POST method in postman. Use the body details from the [Gist](https://gist.github.com/karthikeyanVK/5833fbf6e6f1a334c5ab2a2a579aabce) URL: http://localhost:8085/api/GetProduct![image](https://ct2ouw.bn.files.1drv.com/y4mpKlLL0dAc2mUYhIgJF7e-_tuc70yr6rcmmJf7T13ZjsB2tDM5jW-IttvYC0XdqQPF5pythX-v_sH2kxcwwFxOKbU29fs4bO-j9rjVymKe9arLH9SAAZfffYhFeGQ4quCaRwHDLmBcEicgImkDrKEmn0BhMjvLAOxCPNV8McN74tbVJlAZrvqrRvBDF7qZ_paGVNd1CBONSdHum2DhrE-FQ?width=1111&height=664&cropmode=none)
 * Now add a docker file named as DockerFile in the PetShop.Product project.
 * Copy the content into the DockerFile from the [Gist](https://gist.github.com/karthikeyanVK/e8f38a80b502b41e525e1619a4acef3a) url.
 * Now open the command prompt and navigate to the PetShop.API folder(eg:-E:\Handson\MicroservicesWorkshop2019\PetShop.API)
@@ -54,7 +54,7 @@ docker run -t -p 8080:80 petshoporders
 docker build -t petshopproducts -f  "PetShop.Products/DockerFile" .
 ```
 <br>
-* Now run the azure function to test whether our orders app runs fine in docker environment.
+* Now run the azure function using below command to check whether our orders app runs fine in docker environment.
 
 ```
 docker run -t -p 8085:80 petshopproducts
