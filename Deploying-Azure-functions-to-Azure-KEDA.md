@@ -71,7 +71,7 @@ kubectl apply -f deploy.yaml
 * Run the below command to create yaml file, which has configuration for the Products azure function to be deployed to KEDA. Make sure you replace \<your-docker-registry-name> with your docker account name
 
 ```
- func kubernetes deploy --name petshopproducts --registry <your-docker-registry-name> --dry-run > deploy.yaml
+ func kubernetes deploy --name petshopproducts  --registry <your-docker-registry-name> --dry-run > deploy.yaml
 ```
 
 * Run the below command to Deploy the petshopproducts to KEDA resources.
