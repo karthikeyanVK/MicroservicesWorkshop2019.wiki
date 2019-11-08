@@ -52,7 +52,7 @@ az aks get-credentials --resource-group <resource grp name> --name <AKS Name>
 * Run the below command to create yaml file, which has configuration for the Orders azure function to be deployed to KEDA.
 
 ```
- func kubernetes deploy --name petshoporders --registry <your-docker-registry-name> --javascript --dry-run > deploy.yaml
+ func kubernetes deploy --name petshoporders --registry <your-docker-registry-name> --dry-run > deploy.yaml
 ```
 
 * Deploy the petshoporders to KEDA resources.
