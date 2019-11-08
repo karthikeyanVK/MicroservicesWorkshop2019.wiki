@@ -49,7 +49,7 @@ az aks get-credentials --resource-group <resource grp name> --name <AKS Name>
 
 * Make sure you see the success message as below.
  ![image](https://cn0n3w.bn.files.1drv.com/y4m1I87ccEj4XlYaNhhI3jYe-05yc8Alcxl6vpB0pJe1kzbP298cUEIH2Otk-rqa_yKf7FoPck2ajlUdfG247S3ZS7bDFAmbAfWyyUhEmgP5lG8xaFNUjer98IVmUWjSvCzXsOPQVC8lFUuoW08tm_7WSTY1FzoK2a5CD84sMAXOE6XPk01cJ575lF_A_xdeEuolCl0LRi-2ikWck96Yyy5UA?width=847&height=53&cropmode=none)
-* Run the below command to create yaml file, which has configuration for the Orders azure function to be deployed to KEDA.
+* Run the below command to create yaml file, which has configuration for the Orders azure function to be deployed to KEDA. Make sure you replace \<your-docker-registry-name> with your docker account name
 
 ```
  func kubernetes deploy --name petshoporders --registry <your-docker-registry-name> --dry-run > deploy.yaml
@@ -62,7 +62,7 @@ kubectl apply -f deploy.yaml
 ```
 
 * Navigate to PetShop.Products project in powershell .eg:- E:\Handson\MicroservicesWorkshop2019\PetShop.API\PetShop.Products.
-* Run the below command to create yaml file, which has configuration for the Products azure function to be deployed to KEDA.
+* Run the below command to create yaml file, which has configuration for the Products azure function to be deployed to KEDA. Make sure you replace \<your-docker-registry-name> with your docker account name
 
 ```
  func kubernetes deploy --name petshoproducts --registry <your-docker-registry-name> --dry-run > deploy.yaml
