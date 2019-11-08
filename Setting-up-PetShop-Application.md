@@ -26,11 +26,11 @@ Make sure the following prerequisites are satisfied in your computer before star
 * Create a database named Petshop and form a connection string as below.
 "Server=tcp:entitytestsample.database.windows.net,1433;Initial Catalog=petshop2019;Persist Security Info=False;User ID=entitytestsample;Password=P3tshop123!;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=0;"
 * Open the PetShop.API Solution if not opened already. 
-* Navigate to 
+* Navigate to Petshopcontext.cs in Petshop.DB Access project and change the connection string to the one formed in above step. 
 * Right click on the “PetShop.API” and click Publish.
 * Select Create New in the Popup.
 * Give a unique name for the app and click create.
-* You have successfully created an API app for our Petshop
+* You have successfully created an API app for our Petshop.
 * Copy the url from the opened website and save it in a notepad.
 
 ## Deploy NG Web APP to Azure
