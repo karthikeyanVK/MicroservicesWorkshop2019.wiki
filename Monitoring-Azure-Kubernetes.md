@@ -10,4 +10,13 @@ There are multiple ways to monitor the running containers.
 az aks browse --resource-group <resource group name> --name <Kubernetes name>
 ```
 
+* Navigate to [http://127.0.0.1:8000](http://127.0.0.1:8000) 
+* You might see errors in the page. Then run the below command to provide access to dashboard view. 
+* Stop the command. Then run the below command to provide access to dashboard view.
+
+```
+kubectl create clusterrolebinding kubernetes-dashboard --clusterrole=cluster-admin --serviceaccount=kube-system:kubernetes-dashboard
+```
+
+* Now you will be able to see proper dashboard, play along the dashboard to view all the containers, pods available.
 *
