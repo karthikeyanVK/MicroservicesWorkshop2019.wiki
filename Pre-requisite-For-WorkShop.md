@@ -3,7 +3,7 @@
 * Install Visual studio code
 * Install node version https://nodejs.org/en/download/ Preferred - 12.13.0. 
 
-* Make sure you have tried from the link https://blogs.karthikeyanvk.in/2017/11/how-to-run-net-core-app-using-docker.html , first 5 steps in docker,  till `docker run hello-world`
+* Make sure you have you have followed first 5 steps in docker from the link  https://blogs.karthikeyanvk.in/2017/11/how-to-run-net-core-app-using-docker.html.  Till `docker run hello-world`
 * Create a account in https://hub.docker.com/
 * Save the docker account name.
 * Open Powershell and enter` docker login`
