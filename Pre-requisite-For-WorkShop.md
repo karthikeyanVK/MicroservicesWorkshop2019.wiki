@@ -8,6 +8,7 @@
 * Create a account in https://hub.docker.com/
 * Save the docker account name.
 * Open Powershell and enter` docker login`
+* In Powershell run the command as administrator `set-executionpolicy unrestricted`
 * Run this command to install azure function core tools 
 ` npm i -g azure-functions-core-tools --unsafe-perm true`
 
