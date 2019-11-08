@@ -65,7 +65,7 @@ kubectl apply -f deploy.yaml
 * Run the below command to create yaml file, which has configuration for the Products azure function to be deployed to KEDA.
 
 ```
- func kubernetes deploy --name petshoproducts --registry <your-docker-registry-name> --javascript --dry-run > deploy.yaml
+ func kubernetes deploy --name petshoproducts --registry <your-docker-registry-name> --dry-run > deploy.yaml
 ```
 
 * Deploy the petshopproducts to KEDA resources.
@@ -84,3 +84,5 @@ kubectl get services -w
 * Open the visual studio code which has petshopui.
 * Navigate to environment.ts eg:-  E:\Handson\Test\MicroservicesWorkshop2019\PetShopUI\src\environments\environment.ts and change url accordingly as below. ![image](https://ct0n3w.bn.files.1drv.com/y4mmhBD_9wE5jjbdnUs8sppXczXVvMEKFxJUf3cvfs-0CVopFHVF6eMvQH7ABK-tOrX5TyE78ripqQ7nCoPHLyUUfwKTOQFBGErFgXFE0z0ljidtt-mF0iI6oJ1Re9u3EvhyWwNArmz7XcVUeP53Cu6jTQcsYOg7YjlO0XOAdiDyFMJHRm3ceUeS22m9313ZdzX6D4-YmfLJ3twLNFQ8r2Mlg?width=660&height=244&cropmode=none)
 * Test locally by adding a product and ordering a product.
+
+kubectl create clusterrolebinding kubernetes-dashboard --clusterrole=cluster-admin --serviceaccount=kube-system:kubernetes-dashboard
