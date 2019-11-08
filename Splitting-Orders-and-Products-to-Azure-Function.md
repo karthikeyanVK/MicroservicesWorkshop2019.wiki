@@ -25,7 +25,7 @@ docker build -t petshoporders -f  "PetShop.Orders/DockerFile" .
 docker run -t -p 8080:80 petshoporders
 ```
 
-* Now test the same using Postman with the url - <span class="colour" style="color:rgb(80, 80, 80)">[http://localhost:8080/api/SaveOrders](http://localhost:8081/api/SaveOrders) and use the same body which is used before. Make sure you order id. </span>
+* Now test the same using Postman with the url - <span class="colour" style="color:rgb(80, 80, 80)">[http://localhost:8080/api/SaveOrders](http://localhost:8081/api/SaveOrders) and use the same body which is used before. Make sure you change the order id. </span>
 
 <span class="colour" style="color:rgb(80, 80, 80)"></span>
 
@@ -33,7 +33,7 @@ docker run -t -p 8080:80 petshoporders
 
 ## Separate the Products API
 
-* Add New Project in Petshop.API Solution and search for function in the “New Project” Popup. Name it as PetShop.Products. ![image](https://a92ouw.bn.files.1drv.com/y4mDFni6p-KUjwtBmzXJWRR1E1Kz4WN8rz5xc3_UUUvUcydVDX3ZxERvXs3VSnpWKQRp4-N2iH3j6IjGAM3SrEWShhBVsH1rAQRlgvJxTYDSbpk4G_kIlL9xnQ8banAaoNzBzM9mragOtnulne4_Ctt564jFG3QdT-Y3mzsOs5OtT8jYCn9eVajBiLMoFEM6A9M_6rxUcodLOMWG5Ql3aCaBQ?width=942&height=657&cropmode=none)
+* Add New Project in Petshop.API Solution and search for function in the “Azure function” Popup. Name it as PetShop.Products. ![image](https://a92ouw.bn.files.1drv.com/y4mDFni6p-KUjwtBmzXJWRR1E1Kz4WN8rz5xc3_UUUvUcydVDX3ZxERvXs3VSnpWKQRp4-N2iH3j6IjGAM3SrEWShhBVsH1rAQRlgvJxTYDSbpk4G_kIlL9xnQ8banAaoNzBzM9mragOtnulne4_Ctt564jFG3QdT-Y3mzsOs5OtT8jYCn9eVajBiLMoFEM6A9M_6rxUcodLOMWG5Ql3aCaBQ?width=942&height=657&cropmode=none)
 * Make sure you select AzureFunction V2.Net core.
 ![image](https://bt2ouw.bn.files.1drv.com/y4muFdJz0yGlQJxZX8JeIjhPGkc8f-hMmGeAeny_WXh2e04l355fI9i28YvXJV_4PoHVVCd2KCYTv8jJ1ay2eSot4kYVIXq0b4lZ9Ae5m2PZ_kMUpkT9zDh8AVPTJRje9NpFzPHucYWXBLIsHMcr0ex7DV6tQIRlLn_SorJMT4BnGd79y7-sYj_6unVBF8xrtEekDFuyv_GOYdmai5mHH7HqQ?width=728&height=422&cropmode=none)
 * Rename the Function1.cs to SaveProduct.cs.
