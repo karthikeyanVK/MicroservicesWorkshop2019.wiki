@@ -23,10 +23,8 @@ Make sure the following prerequisites are satisfied in your computer before star
 
 ## Deploy Web API to Azure
 
-* Create a database named Petshop and form a connection string as below.
-"Server=tcp:entitytestsample.database.windows.net,1433;Initial Catalog=petshop2019;Persist Security Info=False;User ID=entitytestsample;Password=P3tshop123!;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=0;"
 * Open the PetShop.API Solution if not opened already. 
-* Navigate to Petshopcontext.cs in Petshop.DB Access project and change the connection string to the one formed in above step. 
+* Navigate to Petshopcontext.cs in Petshop.DB Access project and get the connection string to the connect database if you want it to.
 * Right click on the “PetShop.API” and click Publish.
 * Select Create New in the Popup.
 * Give a unique name for the app and click create.
