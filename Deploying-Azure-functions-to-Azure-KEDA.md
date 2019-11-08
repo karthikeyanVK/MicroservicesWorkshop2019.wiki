@@ -30,7 +30,7 @@
 * Run the command to set the subscription.
 
 ```
-az account set --subscription "8f5de5cb-da38-4417-990e-457c3292608e"
+az account set --subscription "your subscription id"
 ```
 
 * Install AKS Cli using the below command.
