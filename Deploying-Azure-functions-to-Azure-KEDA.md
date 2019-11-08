@@ -25,7 +25,7 @@
  az login
 ```
 
-* Enter the credentials on the page that popup.
+* Enter the credentials on the azure login page that popup.
 * It will list the subscription details, find the subscription id which you have deployed the kubernetes.
 * Run the command to set the subscription.
 
@@ -71,7 +71,7 @@ kubectl apply -f deploy.yaml
 * Run the below command to create yaml file, which has configuration for the Products azure function to be deployed to KEDA. Make sure you replace \<your-docker-registry-name> with your docker account name
 
 ```
- func kubernetes deploy --name petshoproducts --registry <your-docker-registry-name> --dry-run > deploy.yaml
+ func kubernetes deploy --name petshopproducts --registry <your-docker-registry-name> --dry-run > deploy.yaml
 ```
 
 * Run the below command to Deploy the petshopproducts to KEDA resources.
