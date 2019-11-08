@@ -14,6 +14,7 @@
     "Setting-up-PetShop-Application": 1,
     "Splitting-Orders-and-Products-to-Azure-Function": 2,
     "Deploying-Azure-functions-to-Azure-KEDA": 3,
-    "Pre-requisite-For-WorkShop": 4
+    "Pre-requisite-For-WorkShop": 4,
+    "Monitoring-Azure-Kubernetes": 5
   }
 }
