@@ -34,7 +34,7 @@ Make sure the following prerequisites are satisfied in your computer before star
 ## Deploy NG Web APP to Azure
 
 * Open the PetshopUI folder in visual code, if not opened already.
-* Navigate to environment.ts(use CTRL+P) and then copy the api url, you have pasted in the notepad in both orderServiceUrl and productServiceUrl.
+* Navigate to environment.prod.ts(use CTRL+P) and then copy the api url, you have pasted in the notepad in both orderServiceUrl and productServiceUrl.
 * Run “ng build --prod”
 * Right click on the dist/PetShopUI folder and click Deploy to Web App.
 * Select the subscription, create the web app and then deploy.
