@@ -36,7 +36,7 @@ Make sure the following prerequisites are satisfied in your computer before star
 * Open the PetshopUI folder in visual code, if not opened already.
 * Navigate to environment.ts(use CTRL+P) and then copy the api url, you have pasted in the notepad in both orderServiceUrl and productServiceUrl.
 * Run “ng build --prod”
-* Right click on the dist folder and click Deploy to Web App.
+* Right click on the dist/PetShopUI folder and click Deploy to Web App.
 * Select the subscription, create the web app and then deploy.
 * You have successfully created an Web app for our Petshop
 * Login to portal
