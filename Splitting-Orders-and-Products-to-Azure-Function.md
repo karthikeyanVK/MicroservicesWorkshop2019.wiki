@@ -13,7 +13,7 @@
 * Now add a docker file named as DockerFile in the PetShop.Orders project.
 * Copy the content into the DockerFile from the [Gist](https://gist.github.com/karthikeyanVK/e8ce5681bf9b02ec9ccd582bab6e3483) url
 * Now open the command prompt and navigate to the PetShop.API folder(eg:-E:\Handson\MicroservicesWorkshop2019\PetShop.API)
-* Run the below command to build docker image for our azure function.
+* Run the below command to build docker image for our azure function (DONT MISS the DOT). 
 
 ```
 docker build -t petshoporders -f  "PetShop.Orders/DockerFile" .
