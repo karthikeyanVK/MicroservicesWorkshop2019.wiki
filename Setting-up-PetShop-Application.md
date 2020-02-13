@@ -43,4 +43,4 @@ Make sure the following prerequisites are satisfied in your computer before star
 * Find the app you have created.
 * Copy the URL and save it in the notepad
 * Make sure you delete the hoststart.html by navigating to configuration as below.
-![](images/setup/hoststart-del.png) 
+![](https://lq2vna.bn.files.1drv.com/y4m5BDcpvs6kWhnZBEE26t6A2xjzohR89_k8mz3xkLMBH5GyUXUnQ2iMYx8QsCJ3apXxhkv_HWkgyBj5VCiWEuEjkzVky85xJHI34riyAqTm5RiMdtR-M8PzW-ZshdVw-v-EJnpLj7pLugKdzVJr83icAwjLMAz8uTmuexymkCAEKwppvKcEmmb_BXZlu7Jycz_Y3Ffz-rPvN5C6OQPpfvNZg?width=660&height=502&cropmode=none) 
