@@ -42,3 +42,5 @@ Make sure the following prerequisites are satisfied in your computer before star
 * Login to portal
 * Find the app you have created.
 * Copy the URL and save it in the notepad
+* Make sure you delete the hoststart.html by navigating to configuration as below.
+![](images/setup/hoststart-del.png) 

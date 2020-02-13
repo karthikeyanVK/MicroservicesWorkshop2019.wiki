@@ -1,4 +1,4 @@
-# Principle: Deploy Independently & Consumer First
+# Principle: Hide Implementation
 
 ## Separate the Orders API
 

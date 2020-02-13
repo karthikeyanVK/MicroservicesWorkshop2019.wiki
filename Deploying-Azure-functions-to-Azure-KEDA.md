@@ -1,4 +1,4 @@
-# Principle: Deploy Independently & Consumer First
+# Principle: Deploy Independently, Consumer First & Isolate Failure
 
 ## Setup Kubernetes
 
