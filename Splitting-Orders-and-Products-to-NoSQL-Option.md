@@ -50,6 +50,7 @@ docker build -t petshopproducts -f  "PetShop.Products/DockerFile" .
 * Add a new Class named as CosmosDbService for PetShop.DBAccess.CosmosDB
 * Copy and paste the CosmosDbService.cs from the [Gist](https://gist.github.com/karthikeyanVK/7fb665d97ef87196102079af174dafc0)
 * Add New class project PetShop.Business.Orders and add reference to PetShop.DBAccess.CosmosDB and PetShop.Model
+* Open Order.cs of PetShop.Model and add productname and add json attribute as in Gist[https://gist.github.com/karthikeyanVK/a256022b71406a3211f5de4428a1971a]
 * Add New class called OrderService and copy the code from [Gist](https://gist.github.com/karthikeyanVK/4e132fa4a5f4320c1dfe2951b8dd1509)
 * Add Reference to PetShop.Model and PetShop.Business.
 * Build the PetShop.Orders.
@@ -58,7 +59,6 @@ docker build -t petshopproducts -f  "PetShop.Products/DockerFile" .
 * Select the Authorization level to Anonymous.
 * Check the TargetFramework as .Net Core 2.2(Right click on PetShop.Orders and select Properties)
 * Rename the Function1.cs to SaveOrders.cs.
-* Open Order.cs of PetShop.Model and add productname and add json attribute as in Gist[https://gist.github.com/karthikeyanVK/a256022b71406a3211f5de4428a1971a]
 *  If there is Newtonsoft.Json version conflict error run the command
 ```Install-Package Newtonsoft.Json -version 11.0.2 ```
 * Add Reference to PetShop.Business.Orders & PetShop.Model for PetShop.Orders.
@@ -66,6 +66,9 @@ docker build -t petshopproducts -f  "PetShop.Products/DockerFile" .
 ```Install-Package Microsoft.Extensions.Configuration -version 2.2.0 ```
 * Copy the code in to SaveOrders.cs from the [Gist](https://gist.github.com/karthikeyanVK/cbbab4b6b1cd00d58a64dfa3b6e1e6bb).
 * Update the local.setting.json with the json from the [Gist](https://gist.github.com/karthikeyanVK/6d081b628e1faa2b95cb52029b61ae68) url.
+* Right Click on PetShop.Orders -> properties -> Debug, then under Application arguments take control of the args. you can type host start --pause-on-error 
+![](Images/spliting/Changeportno.gif)
+
 * Set the PetShop.Orders as startup project then Run and Test the <span class="colour" style="color:rgb(80, 80, 80)">[http://localhost:7071/api/SaveOrders](http://localhost:7071/api/SaveOrders) </span>in postman and use the body content from the [gist](https://gist.github.com/karthikeyanVK/eede5565ad7af207ada9afd2ab077773). Also makes sure you select content type as JSON and HttpVerb as POST.![image](https://cn2ouw.bn.files.1drv.com/y4mZuIqiZx3xWWscFfj6xRRIOtPb577cjY2KFBV1r9gVRjUzU1KvrhOKeCXKX6eIA2eTbA8l6RcE-ZIKopO0iszfmMb8SFIBK3hckuQYllt_3TVi5bgDJ3pjdVGQ1L3AU4PRs83h6aDKpEg7tKBkUP8T2KZosTAVlovbVGDvObH8RmYC7dYGa-ZiQI20GDYDcIx5xYBxejCc9oo6R_WBtciaw?width=660&height=206&cropmode=none)
 * Now add a docker file named as DockerFile in the PetShop.Orders project.
 * Copy the content into the DockerFile from the [Gist](https://gist.github.com/karthikeyanVK/e8ce5681bf9b02ec9ccd582bab6e3483) url
