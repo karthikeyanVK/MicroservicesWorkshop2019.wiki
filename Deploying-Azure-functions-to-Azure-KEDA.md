@@ -73,7 +73,7 @@ kubectl apply -f deploy.yaml
 ```
 kubectl get services -w
 ```
-![](Images/Keda/getproductip.png)
+![image](images/keda/getproductip.png)
 * Copy the ip to ProductBaseUrl of localsettings.json of Petshop.Orders.
 ---
 ### Deploy Orders to KEDA
