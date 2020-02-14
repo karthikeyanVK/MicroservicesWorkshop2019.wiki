@@ -48,7 +48,7 @@ docker build -t petshopproducts -f  "PetShop.Products/DockerFile" .
 * Add a new Interface named as ICosmosDbService  for PetShop.DBAccess.CosmosDB
 * Copy and paste the ICosmosDbService.cs from the [Gist](https://gist.github.com/karthikeyanVK/3e5a8df811b61fcff072e37a3e1e618d)
 * Add a new Class named as CosmosDbService for PetShop.DBAccess.CosmosDB
-* Copy and paste the ICosmosDbService.cs from the [Gist](https://gist.github.com/karthikeyanVK/7fb665d97ef87196102079af174dafc0)
+* Copy and paste the CosmosDbService.cs from the [Gist](https://gist.github.com/karthikeyanVK/7fb665d97ef87196102079af174dafc0)
 * Add New class project PetShop.Business.Orders and add reference to PetShop.DBAccess.CosmosDB and PetShop.Model
 * Add New class called OrderService and copy the code from [Gist](https://gist.github.com/karthikeyanVK/4e132fa4a5f4320c1dfe2951b8dd1509)
 * Add Reference to PetShop.Model and PetShop.Business.
