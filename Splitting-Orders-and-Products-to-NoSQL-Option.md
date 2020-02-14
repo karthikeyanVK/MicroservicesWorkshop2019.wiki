@@ -65,7 +65,7 @@ docker build -t petshopproducts -f  "PetShop.Products/DockerFile" .
 * If there is Microsoft.Extensions.Configuration.Abstraction version conflict error run the command
 ```Install-Package Microsoft.Extensions.Configuration -version 2.2.0 ```
 * Copy the code in to SaveOrders.cs from the [Gist](https://gist.github.com/karthikeyanVK/cbbab4b6b1cd00d58a64dfa3b6e1e6bb).
-* Update the local.setting.json with the json from the [Gist](https://gist.github.com/karthikeyanVK/1dd8145b2bc18e05050beac5f48a2bac) url.
+* Update the local.setting.json with the json from the [Gist](https://gist.github.com/karthikeyanVK/6d081b628e1faa2b95cb52029b61ae68) url.
 * Set the PetShop.Orders as startup project then Run and Test the <span class="colour" style="color:rgb(80, 80, 80)">[http://localhost:7071/api/SaveOrders](http://localhost:7071/api/SaveOrders) </span>in postman and use the body content from the [gist](https://gist.github.com/karthikeyanVK/eede5565ad7af207ada9afd2ab077773). Also makes sure you select content type as JSON and HttpVerb as POST.![image](https://cn2ouw.bn.files.1drv.com/y4mZuIqiZx3xWWscFfj6xRRIOtPb577cjY2KFBV1r9gVRjUzU1KvrhOKeCXKX6eIA2eTbA8l6RcE-ZIKopO0iszfmMb8SFIBK3hckuQYllt_3TVi5bgDJ3pjdVGQ1L3AU4PRs83h6aDKpEg7tKBkUP8T2KZosTAVlovbVGDvObH8RmYC7dYGa-ZiQI20GDYDcIx5xYBxejCc9oo6R_WBtciaw?width=660&height=206&cropmode=none)
 * Now add a docker file named as DockerFile in the PetShop.Orders project.
 * Copy the content into the DockerFile from the [Gist](https://gist.github.com/karthikeyanVK/e8ce5681bf9b02ec9ccd582bab6e3483) url
