@@ -74,7 +74,7 @@ kubectl apply -f deploy.yaml
 kubectl get services -w
 ```
 ![image](images/keda/getproductip.png)
-* Copy the ip to ProductBaseUrl of localsettings.json of Petshop.Orders.
+* Copy the ip to ProductBaseUrl of localsettings.json of Petshop.Orders and replace http://localhost:7071/api/UpdateProductQuantity as Ip.copied.keda/api/UpdateProductQuantity.
 ---
 ### Deploy Orders to KEDA
 * Navigate to PetShop.Orders project in powershell .eg:- E:\Handson\MicroservicesWorkshop2019\PetShop.API\PetShop.Orders.

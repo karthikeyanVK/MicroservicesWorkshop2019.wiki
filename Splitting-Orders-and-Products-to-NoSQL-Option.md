@@ -43,7 +43,7 @@ docker build -t petshopproducts -f  "PetShop.Products/DockerFile" .
  ![image](https://ma2vna.bn.files.1drv.com/y4moMOweoLJ9HTisMgvIZwAv9eklMUz1vopg9mOe0ue9WemFmdNMGlGZCi8GpAaCG55q_whaW5PbWladKxs2vBG72jt_m5J-ROtT-C8GF8E-npYkNWfnnduug_G-yEX7JTVtR_01F2_BQIdcQARZjlTUEKHkvIH7Aqmh5dU834QNYcKogjj1P8BKzK9CfZDei2SnzlNhOG-HKRPKZBfobTylg?width=660&height=461&cropmode=none)
 * In the Package Manager console run below command to install cosmosdb, Make sure you select PetShop.DBAccess.CosmosDB
 ```Install-Package Microsoft.Azure.Cosmos ```
-![image](Images/setup/ngdeploy4.jpg)
+![](Images/Spliting/cosmosdbinstall.png)
 * Add Reference to PetShop.Model for PetShop.DBAccess.CosmosDB
 * Add a new Interface named as ICosmosDbService  for PetShop.DBAccess.CosmosDB
 * Copy and paste the ICosmosDbService.cs from the [Gist](https://gist.github.com/karthikeyanVK/3e5a8df811b61fcff072e37a3e1e618d)
@@ -68,7 +68,7 @@ docker build -t petshopproducts -f  "PetShop.Products/DockerFile" .
 * Update the local.setting.json with the json from the [Gist](https://gist.github.com/karthikeyanVK/6d081b628e1faa2b95cb52029b61ae68) url.
 * Right Click on PetShop.Orders -> properties -> Debug, then under Application arguments take control of the args. 
 Then Enter ``` host start --pause-on-error ```
-![image](Images/spliting/Changeportno.gif)
+![](Images/Spliting/Changeportno.gif)
 * Run the PetShop.Products by right Clicking on project -> Debug -> Start New Instance
 * Product is run because the product count should be reduced on order. 
 * Set the PetShop.Orders as startup project then Run and Test the <span class="colour" style="color:rgb(80, 80, 80)">[http://localhost:7072/api/SaveOrders](http://localhost:7071/api/SaveOrders) </span>in postman and use the body content from the [gist](https://gist.github.com/karthikeyanVK/eede5565ad7af207ada9afd2ab077773). Also makes sure you select content type as JSON and HttpVerb as POST.![image](https://cn2ouw.bn.files.1drv.com/y4mZuIqiZx3xWWscFfj6xRRIOtPb577cjY2KFBV1r9gVRjUzU1KvrhOKeCXKX6eIA2eTbA8l6RcE-ZIKopO0iszfmMb8SFIBK3hckuQYllt_3TVi5bgDJ3pjdVGQ1L3AU4PRs83h6aDKpEg7tKBkUP8T2KZosTAVlovbVGDvObH8RmYC7dYGa-ZiQI20GDYDcIx5xYBxejCc9oo6R_WBtciaw?width=660&height=206&cropmode=none)
