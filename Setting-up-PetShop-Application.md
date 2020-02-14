@@ -37,6 +37,13 @@ Make sure the following prerequisites are satisfied in your computer before star
 * Navigate to environment.prod.ts(use CTRL+P) and then copy the api url, you have pasted in the notepad in both orderServiceUrl and productServiceUrl.
 * Run “ng build --prod”
 * Right click on the dist/PetShopUI folder and click Deploy to Web App.
+![](Images/setup/ngdeploy1.jpg)
+![](Images/setup/ngdeploy2.jpg)
+![](Images/setup/ngdeploy3.jpg)
+![](Images/setup/ngdeploy4.jpg)
+* Make sure you select windows OS, otherwise it will not work
+![](Images/setup/ngdeploy5.jpg)
+![](Images/setup/ngdeploy6.jpg)
 * Select the subscription, create the web app and then deploy.
 * You have successfully created an Web app for our Petshop
 * Login to portal

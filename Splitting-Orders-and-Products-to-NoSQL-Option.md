@@ -3,7 +3,7 @@
 
 ## Separate the Products API
 
-
+* Add a New Class to PetShop.Model named as OrderedProduct.cs, add content from the [Gist](https://gist.github.com/karthikeyanVK/dd31b0a23aa9ac7c1c6e98e8fe607236)
 * Add New Project in Petshop.API Solution and search for function in the Popup. Name it as PetShop.Products. ![image](https://a92ouw.bn.files.1drv.com/y4mDFni6p-KUjwtBmzXJWRR1E1Kz4WN8rz5xc3_UUUvUcydVDX3ZxERvXs3VSnpWKQRp4-N2iH3j6IjGAM3SrEWShhBVsH1rAQRlgvJxTYDSbpk4G_kIlL9xnQ8banAaoNzBzM9mragOtnulne4_Ctt564jFG3QdT-Y3mzsOs5OtT8jYCn9eVajBiLMoFEM6A9M_6rxUcodLOMWG5Ql3aCaBQ?width=942&height=657&cropmode=none)
 * Make sure you select AzureFunction V2.Net core. 
 ![image](https://bt2ouw.bn.files.1drv.com/y4muFdJz0yGlQJxZX8JeIjhPGkc8f-hMmGeAeny_WXh2e04l355fI9i28YvXJV_4PoHVVCd2KCYTv8jJ1ay2eSot4kYVIXq0b4lZ9Ae5m2PZ_kMUpkT9zDh8AVPTJRje9NpFzPHucYWXBLIsHMcr0ex7DV6tQIRlLn_SorJMT4BnGd79y7-sYj_6unVBF8xrtEekDFuyv_GOYdmai5mHH7HqQ?width=728&height=422&cropmode=none)
@@ -56,6 +56,7 @@ docker build -t petshopproducts -f  "PetShop.Products/DockerFile" .
 * Right click on Petshop.API solution and select Add New Project and search for function in the Popup. Name it as PetShop.Orders.![image](https://a92ouw.bn.files.1drv.com/y4mDFni6p-KUjwtBmzXJWRR1E1Kz4WN8rz5xc3_UUUvUcydVDX3ZxERvXs3VSnpWKQRp4-N2iH3j6IjGAM3SrEWShhBVsH1rAQRlgvJxTYDSbpk4G_kIlL9xnQ8banAaoNzBzM9mragOtnulne4_Ctt564jFG3QdT-Y3mzsOs5OtT8jYCn9eVajBiLMoFEM6A9M_6rxUcodLOMWG5Ql3aCaBQ?width=942&height=657&cropmode=none)
 * Make sure you select AzureFunction V2.Net core.![image](https://bt2ouw.bn.files.1drv.com/y4muFdJz0yGlQJxZX8JeIjhPGkc8f-hMmGeAeny_WXh2e04l355fI9i28YvXJV_4PoHVVCd2KCYTv8jJ1ay2eSot4kYVIXq0b4lZ9Ae5m2PZ_kMUpkT9zDh8AVPTJRje9NpFzPHucYWXBLIsHMcr0ex7DV6tQIRlLn_SorJMT4BnGd79y7-sYj_6unVBF8xrtEekDFuyv_GOYdmai5mHH7HqQ?width=728&height=422&cropmode=none)
 * Select the Authorization level to Anonymous.
+* Check the TargetFramework as .Net Core 2.2(Right click on PetShop.Orders and select Properties)
 * Rename the Function1.cs to SaveOrders.cs.
 * Open Order.cs of PetShop.Model and add productname and add json attribute as in Gist[https://gist.github.com/karthikeyanVK/a256022b71406a3211f5de4428a1971a]
 *  If there is Newtonsoft.Json version conflict error run the command
