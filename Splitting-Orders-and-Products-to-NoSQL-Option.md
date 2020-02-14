@@ -20,8 +20,8 @@
 * Test SaveProduct function using postman. Choose POST method in postman. Use the body details from the [Gist](https://gist.github.com/karthikeyanVK/5833fbf6e6f1a334c5ab2a2a579aabce) URL: [http://localhost:7071/api/SaveProduct](http://localhost:8085/api/GetProduct)
  ![image](https://ct2ouw.bn.files.1drv.com/y4mpKlLL0dAc2mUYhIgJF7e-_tuc70yr6rcmmJf7T13ZjsB2tDM5jW-IttvYC0XdqQPF5pythX-v_sH2kxcwwFxOKbU29fs4bO-j9rjVymKe9arLH9SAAZfffYhFeGQ4quCaRwHDLmBcEicgImkDrKEmn0BhMjvLAOxCPNV8McN74tbVJlAZrvqrRvBDF7qZ_paGVNd1CBONSdHum2DhrE-FQ?width=1111&height=664&cropmode=none)
 * Test GetProducts function using postman. Choose get method in postman. URL: [http://localhost:7071/api/GetProducts](http://localhost:8085/api/GetProducts)![image](https://b92ouw.bn.files.1drv.com/y4mgWj58egAkRh5lI7J5_bIbVYmE6yXrCcoPXI-_4cuz4tyIUXFId_ddVuU5bMKr8b1KOfZM8PXlsmLamayG0QmCArH8OkHgLC2f3u-bsJMNoA3I9ZWtaz8E6aM2RYfTwWHEb1IGQxDvfEi7qMGsdZI2iBhyT3uIGOEwnzyOX6EBsaid-3BPfLfIVYfAw5kj6svwpZUcyCp7_JGvtFzOdbp0Q?width=1507&height=737&cropmode=none)
-* Test UpdateProductQuantity function using postman. Choose POST method in postman. Use the body details from the [Gist](https://gist.github.com/karthikeyanVK/5833fbf6e6f1a334c5ab2a2a579aabce) URL: [http://localhost:7071/api/SaveProduct](http://localhost:8085/api/GetProduct)
- ![image](https://ct2ouw.bn.files.1drv.com/y4mpKlLL0dAc2mUYhIgJF7e-_tuc70yr6rcmmJf7T13ZjsB2tDM5jW-IttvYC0XdqQPF5pythX-v_sH2kxcwwFxOKbU29fs4bO-j9rjVymKe9arLH9SAAZfffYhFeGQ4quCaRwHDLmBcEicgImkDrKEmn0BhMjvLAOxCPNV8McN74tbVJlAZrvqrRvBDF7qZ_paGVNd1CBONSdHum2DhrE-FQ?width=1111&height=664&cropmode=none)
+* Test UpdateProductQuantity function using postman. Choose POST method in postman. Use the body details from the [Gist](https://gist.github.com/karthikeyanVK/c24ab34bbdaa7439407e834b7a637c83)
+ ![image](Images/Spliting/updateprodqty-result.png)
 * Now add a docker file named as DockerFile in the PetShop.Product project.
 * Copy the content into the DockerFile from the [Gist](https://gist.github.com/karthikeyanVK/e8f38a80b502b41e525e1619a4acef3a) url.
 * Now open the command prompt and navigate to the PetShop.API folder(eg:-E:\Handson\MicroservicesWorkshop2019\PetShop.API)
@@ -30,14 +30,9 @@
 ```
 docker build -t petshopproducts -f  "PetShop.Products/DockerFile" .
 ```
-<br>
-* Now run the azure function using below command to check whether our orders app runs fine in docker environment.
 
-```
-docker run -t -p 8085:80 petshopproducts
-```
 
-* Now test the same using Postman with the url -[ http://localhost:8085/api/SaveProduct](http://localhost:8085/api/SaveProduct) <span class="colour" style="color:rgb(80, 80, 80)">& </span>[http://localhost:8085/api/GetProducts](http://localhost:8085/api/SaveProduct) and use the same body which is used before.
+* Make sure the docker build worked without any errors.
 
 - - -
 
@@ -79,7 +74,7 @@ docker run -t -p 8085:80 petshopproducts
 ```
 docker build -t petshoporders -f  "PetShop.Orders/DockerFile" .
 ```
-
+* Make sure the docker build worked without any errors.
 
 
 
@@ -103,10 +98,8 @@ docker tag petshopproducts <your-docker-registry-name>/petshopproducts
 * Push the file to docker hub using the below command.
 
 ```
-docker push karthik3030/petshoporders 
-docker push karthik3030/petshopproducts
+docker push <your-docker-registry-name>/petshoporders 
+docker push <your-docker-registry-name>/petshopproducts
 ```
-<br>
-Next: [Deploying Azure functions to Azure KEDA](https://github.com/karthikeyanVK/MicroservicesWorkshop2019/wiki/Deploying-Azure-functions-to-Azure-KEDA)
 
-# Deploying Azure functions to Azure KEDA
+Next: [Deploying Azure functions to Azure KEDA](https://github.com/karthikeyanVK/MicroservicesWorkshop2019/wiki/Deploying-Azure-functions-to-Azure-KEDA)
