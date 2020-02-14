@@ -21,7 +21,7 @@
  ![image](https://ct2ouw.bn.files.1drv.com/y4mpKlLL0dAc2mUYhIgJF7e-_tuc70yr6rcmmJf7T13ZjsB2tDM5jW-IttvYC0XdqQPF5pythX-v_sH2kxcwwFxOKbU29fs4bO-j9rjVymKe9arLH9SAAZfffYhFeGQ4quCaRwHDLmBcEicgImkDrKEmn0BhMjvLAOxCPNV8McN74tbVJlAZrvqrRvBDF7qZ_paGVNd1CBONSdHum2DhrE-FQ?width=1111&height=664&cropmode=none)
 * Test GetProducts function using postman. Choose get method in postman. URL: [http://localhost:7071/api/GetProducts](http://localhost:8085/api/GetProducts)![image](https://b92ouw.bn.files.1drv.com/y4mgWj58egAkRh5lI7J5_bIbVYmE6yXrCcoPXI-_4cuz4tyIUXFId_ddVuU5bMKr8b1KOfZM8PXlsmLamayG0QmCArH8OkHgLC2f3u-bsJMNoA3I9ZWtaz8E6aM2RYfTwWHEb1IGQxDvfEi7qMGsdZI2iBhyT3uIGOEwnzyOX6EBsaid-3BPfLfIVYfAw5kj6svwpZUcyCp7_JGvtFzOdbp0Q?width=1507&height=737&cropmode=none)
 * Test UpdateProductQuantity function using postman. Choose POST method in postman. Use the body details from the [Gist](https://gist.github.com/karthikeyanVK/c24ab34bbdaa7439407e834b7a637c83)
- ![image](Images/Spliting/updateprodqty-result.png)
+ ![](Images/Spliting/updateprodqty-result.png)
 * Now add a docker file named as DockerFile in the PetShop.Product project.
 * Copy the content into the DockerFile from the [Gist](https://gist.github.com/karthikeyanVK/e8f38a80b502b41e525e1619a4acef3a) url.
 * Now open the command prompt and navigate to the PetShop.API folder(eg:-E:\Handson\MicroservicesWorkshop2019\PetShop.API)
@@ -43,7 +43,7 @@ docker build -t petshopproducts -f  "PetShop.Products/DockerFile" .
  ![image](https://ma2vna.bn.files.1drv.com/y4moMOweoLJ9HTisMgvIZwAv9eklMUz1vopg9mOe0ue9WemFmdNMGlGZCi8GpAaCG55q_whaW5PbWladKxs2vBG72jt_m5J-ROtT-C8GF8E-npYkNWfnnduug_G-yEX7JTVtR_01F2_BQIdcQARZjlTUEKHkvIH7Aqmh5dU834QNYcKogjj1P8BKzK9CfZDei2SnzlNhOG-HKRPKZBfobTylg?width=660&height=461&cropmode=none)
 * In the Package Manager console run below command to install cosmosdb, Make sure you select PetShop.DBAccess.CosmosDB
 ```Install-Package Microsoft.Azure.Cosmos ```
-![image](Images/spliting/cosmosdbinstall.png)
+![image](Images/setup/ngdeploy4.jpg)
 * Add Reference to PetShop.Model for PetShop.DBAccess.CosmosDB
 * Add a new Interface named as ICosmosDbService  for PetShop.DBAccess.CosmosDB
 * Copy and paste the ICosmosDbService.cs from the [Gist](https://gist.github.com/karthikeyanVK/3e5a8df811b61fcff072e37a3e1e618d)
