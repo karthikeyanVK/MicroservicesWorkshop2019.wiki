@@ -26,5 +26,9 @@ kubectl create clusterrolebinding kubernetes-dashboard --clusterrole=cluster-adm
 * Login to portal, if not already.
 * Navigate to the created Azure kubernetes service.
 * Click on Logs.
+* Run the below command to see live metrics
+```
+kubectl create clusterrolebinding clusterUser --clusterrole=cluster-admin --serviceaccount=kube-system:kubernetes-dashboard
+```
 * Check out the log that was written by our Petshop orders and Products
 .![image](https://bn0ita.bn.files.1drv.com/y4mpDI10-esGyHGDupOI4gamrGvwQutoyKpSkaqhqVX3Xni8dBnQoU4UnQyuJU2phZnDhnGcA7KGULegQfezdL51-bFNq0n4JWuXKD7lOVVQJ-eqtjsQHIkcpJsKQh5csbvlOw78GPaJl-AHnxlKWxDhcOyxCO_n6rFtJs1Ll5eIpiOmR86eA82jT_bK7nzI9RuZUQDxa-N0K3aFtPeCKMJng?width=660&height=292&cropmode=none)
