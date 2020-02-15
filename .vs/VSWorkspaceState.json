@@ -1,6 +1,11 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\Images",
+    "\\Images\\Keda",
+    "\\Images\\setup",
+    "\\Images\\Spliting"
   ],
+  "SelectedNode": "\\Monitoring-Azure-Kubernetes.md",
   "PreviewInSolutionExplorer": false
 }
